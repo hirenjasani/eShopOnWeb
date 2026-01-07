@@ -6,10 +6,10 @@ on: [push, workflow_dispatch]
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
   RESOURCE-GROUP: az2006-rg
-  LOCATION: westindia
+  LOCATION: eastus
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 5bf0e836-dc04-4ebc-abae-86b76ebf2c02
-  WEBAPP-NAME: az2006app16721
+  WEBAPP-NAME: az2006app29971
 
 jobs:
   #Build, test and publish .net web project in repository
